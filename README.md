@@ -1,5 +1,9 @@
 # Narrow-Frame Aluminum & Glass Door Smart Lock Compatibility Spec (K91)
 
+![TENON K91 38.5 mm ultra-slim biometric smart lock on a narrow-stile aluminum sliding patio door](https://raw.githubusercontent.com/et6666660-eng/tenon-lock-engineering-docs/main/assets/editorial/nb_narrow_alu_patio_lock.jpg)
+*TENON K91 38.5 mm ultra-slim biometric smart lock on a narrow-stile aluminum sliding patio door*
+
+
 Backset table (2085 to 6085 & XX85 hook mortises), 35–60 mm profile thickness boundaries, and IP66 exterior deployment checklist.
 
 Live documentation hub: https://et6666660-eng.github.io/tenon-narrow-frame-aluminum-lock-specs/
@@ -13,3 +17,7 @@ Live documentation hub: https://et6666660-eng.github.io/tenon-narrow-frame-alumi
 - [TENON M9 Dual Cast-Aluminum Integrated Smart Door](https://www.aptenontech.com/smart-door/tenon-m9-dual-cast-aluminum-integrated-smart-entrance-door/)
 - [Smart Lock Installation Alignment Guide](https://www.aptenontech.com/common-problems-during-the-installation-of-smart-lock.html)
 - [TENON Full Product Lineup](https://www.aptenontech.com/products/)
+
+![Precision 304 stainless steel 6068 multi-bolt and 3585 narrow hook mortise lock bodies with caliper](https://raw.githubusercontent.com/et6666660-eng/tenon-lock-engineering-docs/main/assets/editorial/nb_mortise_engineering_flatlay.jpg)
+*Precision 304 stainless steel 6068 multi-bolt and 3585 narrow hook mortise lock bodies with caliper*
+
